@@ -1,4 +1,4 @@
-# Networkwalks Cybersecurity Internship — Batch B082
+# Networkwalks Cybersecurity Internship
 ## Week 2 — Phase 1 (Reconnaissance) & Phase 2 (Network Scanning)
 
 ![Internship](https://img.shields.io/badge/Internship-Networkwalks_Academy-blue) ![Batch](https://img.shields.io/badge/Batch-B082-brightgreen) ![Domain](https://img.shields.io/badge/Domain-Cybersecurity_%26_Ethical_Hacking-red) ![Status](https://img.shields.io/badge/Status-Week_2_In_Progress-orange)
@@ -12,8 +12,8 @@
 | **Name** | Manivel R |
 | **College** | University College of Engineering, BIT Campus, Anna University |
 | **Degree** | B.E. Computer Science Engineering (AI & ML) |
-| **GitHub** | [@manivel-cyber-ai](https://github.com/manivel-cyber-ai) |
-| **Portfolio** | [manivel-cyber-ai.github.io](https://manivel-cyber-ai.github.io) |
+| **GitHub** | [@manivelx](https://github.com/manivelx) |
+| **Portfolio** | [manivelx.github.io](https://manivelx.github.io) |
 
 ---
 
@@ -99,6 +99,6 @@ devices owned by the tester. All materials are for education and internship purp
 ## 👤 Author
 
 **Manivel R**
-Cybersecurity Intern, Batch B082 — Networkwalks Academy
-GitHub: [manivel-cyber-ai](https://github.com/manivel-cyber-ai)
-Portfolio: [manivel-cyber-ai.github.io](https://manivel-cyber-ai.github.io)
+Cybersecurity Intern — Networkwalks Academy
+GitHub: [manivelx](https://github.com/manivelx)
+Portfolio: [manivelx.github.io](https://manivelx.github.io)
