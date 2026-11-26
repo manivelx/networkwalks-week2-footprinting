@@ -1,7 +1,7 @@
 # Networkwalks Cybersecurity Internship
 ## Week 2 — Phase 1 (Reconnaissance) & Phase 2 (Network Scanning)
 
-![Internship](https://img.shields.io/badge/Internship-Networkwalks_Academy-blue) ![Batch](https://img.shields.io/badge/Batch-B082-brightgreen) ![Domain](https://img.shields.io/badge/Domain-Cybersecurity_%26_Ethical_Hacking-red) ![Status](https://img.shields.io/badge/Status-Week_2_In_Progress-orange)
+![Internship](https://img.shields.io/badge/Internship-Networkwalks_Academy-blue) ![Batch](https://img.shields.io/badge/Batch-B082-brightgreen) ![Domain](https://img.shields.io/badge/Domain-Cybersecurity_%26_Ethical_Hacking-red) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
 ---
 
@@ -18,7 +18,7 @@
 ---
 
 **Authorized target:** networkwalks.com + tester's own local network
-**Authorization:** [`LOA.pdf`](./LOA.pdf) — Ref. NW-LOA-B082-017, valid 17–24 Aug 2026
+**Authorization:** [`W2-PM Permission Letter.pdf`](./W2-PM%20Permission%20Letter.pdf) — Ref. NW-LOA-B082-017, valid 17–24 Aug 2026
 
 > All activity in this repository was performed strictly within the scope defined in the signed Letter
 > of Authorization: passive/light OSINT against `networkwalks.com`, and a host-discovery scan of the
@@ -39,8 +39,6 @@
 - Evidence (screenshots)
 - Appendix A: full raw theHarvester output
 
-A lighter markdown version is also included: [`Week2_Phase1-2_Report.md`](./Week2_Phase1-2_Report.md)
-
 ---
 
 ## 🗂️ Repository Contents
@@ -48,8 +46,6 @@ A lighter markdown version is also included: [`Week2_Phase1-2_Report.md`](./Week
 | File | Description |
 |---|---|
 | [`W2_Report_Manivel_R.docx`](./W2_Report_Manivel_R.docx) | Final Word report (official template) |
-| [`Week2_Phase1-2_Report.md`](./Week2_Phase1-2_Report.md) | Markdown version of the report |
-| [`LOA.pdf`](./LOA.pdf) | Signed Letter of Authorization (NW-LOA-B082-017) |
 | [`run1_baidu.txt`](./run1_baidu.txt) | theHarvester — Baidu source, networkwalks.com |
 | [`run2_all.txt`](./run2_all.txt) | theHarvester — aggregated `all` sources, networkwalks.com (primary findings) |
 | [`run3_crtsh.txt`](./run3_crtsh.txt) | theHarvester — crt.sh source, networkwalks.com |
