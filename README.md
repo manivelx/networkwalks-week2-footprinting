@@ -1,14 +1,14 @@
 <h1 align="center">Networkwalks · Week 02</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=NMAP%20%20%C2%B7%20%20RECONNAISSANCE%20%20%C2%B7%20%20OSINT%20%20%C2%B7%20%20CYBERSECURITY" alt="nmap, reconnaissance, osint, cybersecurity" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=D97706&center=true&vCenter=true&width=900&lines=THEHARVESTER%20%20%C2%B7%20%20OSINT%20%20%C2%B7%20%20ZENMAP%20%20%C2%B7%20%20NMAP" alt="THEHARVESTER, OSINT, ZENMAP, NMAP" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=E53935" alt="nmap" />
-  <img src="https://img.shields.io/badge/RECONNAISSANCE-171717?style=for-the-badge&labelColor=E53935" alt="reconnaissance" />
-  <img src="https://img.shields.io/badge/OSINT-171717?style=for-the-badge&labelColor=E53935" alt="osint" />
-  <img src="https://img.shields.io/badge/CYBERSECURITY-171717?style=for-the-badge&labelColor=E53935" alt="cybersecurity" />
+  <img src="https://img.shields.io/badge/THEHARVESTER-171717?style=for-the-badge&labelColor=D97706" alt="THEHARVESTER" />
+  <img src="https://img.shields.io/badge/OSINT-171717?style=for-the-badge&labelColor=D97706" alt="OSINT" />
+  <img src="https://img.shields.io/badge/ZENMAP-171717?style=for-the-badge&labelColor=D97706" alt="ZENMAP" />
+  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=D97706" alt="NMAP" />
 </p>
 
 <p align="center">
