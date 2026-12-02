@@ -1,21 +1,5 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="Networkwalks · Week 02 — PASSIVE OSINT · DOMAIN FOOTPRINTING · LOCAL HOST DISCOVERY" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/theHarvester-171717?style=for-the-badge&labelColor=D97706" alt="theHarvester" />
-  <img src="https://img.shields.io/badge/OSINT-171717?style=for-the-badge&labelColor=D97706" alt="OSINT" />
-  <img src="https://img.shields.io/badge/Zenmap-171717?style=for-the-badge&labelColor=D97706" alt="Zenmap" />
-  <img src="https://img.shields.io/badge/Nmap-171717?style=for-the-badge&labelColor=D97706" alt="Nmap" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
-</p>
-
----
-
-# Week 2 — Phase 1 (Reconnaissance) & Phase 2 (Network Scanning)
+# Networkwalks Cybersecurity Internship
+## Week 2 — Phase 1 (Reconnaissance) & Phase 2 (Network Scanning)
 
 ![Internship](https://img.shields.io/badge/Internship-Networkwalks_Academy-blue) ![Batch](https://img.shields.io/badge/Batch-B082-brightgreen) ![Domain](https://img.shields.io/badge/Domain-Cybersecurity_%26_Ethical_Hacking-red) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
