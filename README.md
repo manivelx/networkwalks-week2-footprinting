@@ -1,16 +1,23 @@
+<h1 align="center">Networkwalks · Week 02</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Networkwalks%20%C2%B7%20Week%2002&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=RECONNAISSANCE%20%C2%B7%20NETWORK%20FOOTPRINTING&descAlignY=70&descSize=14" alt="Networkwalks · Week 02 — RECONNAISSANCE · NETWORK FOOTPRINTING" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=NMAP%20%20%C2%B7%20%20RECONNAISSANCE%20%20%C2%B7%20%20OSINT%20%20%C2%B7%20%20CYBERSECURITY" alt="nmap, reconnaissance, osint, cybersecurity" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=E53935" alt="nmap" />
+  <img src="https://img.shields.io/badge/RECONNAISSANCE-171717?style=for-the-badge&labelColor=E53935" alt="reconnaissance" />
+  <img src="https://img.shields.io/badge/OSINT-171717?style=for-the-badge&labelColor=E53935" alt="osint" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-171717?style=for-the-badge&labelColor=E53935" alt="cybersecurity" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-## Week 2 — Phase 1 (Reconnaissance) & Phase 2 (Network Scanning)
+# Week 2 — Phase 1 (Reconnaissance) & Phase 2 (Network Scanning)
 
 ![Internship](https://img.shields.io/badge/Internship-Networkwalks_Academy-blue) ![Batch](https://img.shields.io/badge/Batch-B082-brightgreen) ![Domain](https://img.shields.io/badge/Domain-Cybersecurity_%26_Ethical_Hacking-red) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
