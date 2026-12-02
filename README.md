@@ -55,6 +55,7 @@
 | [`harvester2.png`](./harvester2.png) | theHarvester `all` run, microsoft.com (tool validation) |
 | [`harvester3.png`](./harvester3.png) | theHarvester `all` run, networkwalks.com |
 | [`harvester4.png`](./harvester4.png) | theHarvester Baidu run, networkwalks.com |
+| [`ipconfig-result.png`](./ipconfig-result.png) | Windows IP configuration used to identify the tester's local subnet |
 | [`zenmap-results.png`](./zenmap-results.png) | Zenmap ping scan output (IPs/MACs masked) |
 | [`zenmap-topology.png`](./zenmap-topology.png) | Zenmap network topology export (IPs/MACs masked) |
 
