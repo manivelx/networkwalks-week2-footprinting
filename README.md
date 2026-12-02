@@ -1,14 +1,12 @@
-<h1 align="center">Networkwalks · Week 02</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=D97706&center=true&vCenter=true&width=900&lines=THEHARVESTER%20%20%C2%B7%20%20OSINT%20%20%C2%B7%20%20ZENMAP%20%20%C2%B7%20%20NMAP" alt="THEHARVESTER, OSINT, ZENMAP, NMAP" />
+  <img src="./readme-banner.svg" alt="Networkwalks · Week 02 — PASSIVE OSINT · DOMAIN FOOTPRINTING · LOCAL HOST DISCOVERY" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/THEHARVESTER-171717?style=for-the-badge&labelColor=D97706" alt="THEHARVESTER" />
+  <img src="https://img.shields.io/badge/theHarvester-171717?style=for-the-badge&labelColor=D97706" alt="theHarvester" />
   <img src="https://img.shields.io/badge/OSINT-171717?style=for-the-badge&labelColor=D97706" alt="OSINT" />
-  <img src="https://img.shields.io/badge/ZENMAP-171717?style=for-the-badge&labelColor=D97706" alt="ZENMAP" />
-  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=D97706" alt="NMAP" />
+  <img src="https://img.shields.io/badge/Zenmap-171717?style=for-the-badge&labelColor=D97706" alt="Zenmap" />
+  <img src="https://img.shields.io/badge/Nmap-171717?style=for-the-badge&labelColor=D97706" alt="Nmap" />
 </p>
 
 <p align="center">
